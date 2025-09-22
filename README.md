@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mathcore_project
 # Mathcore - Guia Completo de Configuração e Uso
 
@@ -184,3 +185,6 @@ Whatsapp : 11 966203499;
 Gmail: christian.miranda.correia@gmail.com
 Agora você está pronto para explorar e contribuir com o **Mathcore**! 
 
+=======
+# desespero
+>>>>>>> c7faef2a6ddca7b0b6ca23596aa0858d24320582
