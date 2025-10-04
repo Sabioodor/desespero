@@ -11,7 +11,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 
 
 
-type HomeScreenNavigationProp = StackNavigationProp<RootStackParamList, 'home'>;
+type HomeScreenNavigationProp = StackNavigationProp<RootStackParamList, 'Home'>;
 
 const Home2Screen = () => {
   const navigation = useNavigation<HomeScreenNavigationProp>();
@@ -40,7 +40,9 @@ const Home2Screen = () => {
 
 
   return (
-    <ScrollView style={styles.container}>
+    <ScrollView style={styles.container}
+    showsVerticalScrollIndicator={false} // remove a barra vertical
+                 showsHorizontalScrollIndicator={false} >
       <Text style={styles.title}>MathCore</Text>
       <Text style={styles.prompt}>O que vamos aprender hoje, {username}?</Text>
 
@@ -53,7 +55,7 @@ const Home2Screen = () => {
   <View style={styles.GeoPogress}>
     <LinearGradient
       colors={['#219d40', '#FFFFFF']}
-      locations={[0.25, 0.01]} //Branco vai de 100% a 1%, verde de 0% a indefinido
+      locations={[0.25, 0.01]} //Branco vai de 100% a 1%, verde de 25% a indefinido
       start={{ x: 0, y: 0 }}
       end={{ x: 1, y: 0 }}
       style={StyleSheet.absoluteFill} // Preenche o contêiner com o gradiente

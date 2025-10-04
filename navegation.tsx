@@ -125,7 +125,7 @@ const Cornhub: React.FC<CornhubProps> = ({ session }) => {
             let iconName;
 
             if (route.name === 'Home2') {
-              iconName = 'home2';
+              iconName = 'home';
             } else if (route.name === 'Settings') {
               iconName = 'person';
             } else if (route.name === 'Friends') {
